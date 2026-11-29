@@ -305,7 +305,6 @@
 // }
 // console.log(buyAndSellStock(stocks));
 
-
 // const stocks = [2, 8, 3, 4, 6, 1, 9, 5, 12];
 
 // function buyAndSellStock(stocks) {
@@ -327,8 +326,30 @@
 //   return maxProfit;
 // }
 
-// console.log(buyAndSellStock(stocks)); // 
+// console.log(buyAndSellStock(stocks)); //
 
 // Best Time to Buy and Sell Stock is the One Pass (Greedy) approach.
 
 // It reduces your time complexity from O(n²) to O(n).
+
+// find the maximum consecutive ones from given binary array
+
+// const arr = [1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1];
+
+// function findMax(arr) {
+//   let counter = 0;
+//   let maxNum = 0;
+
+//   for (let i = 0; i < arr.length; i++) {
+//     if (arr[i] !== 0) {
+//       counter++;
+//       if (counter > maxNum) maxNum = counter;
+//     } else {
+//       counter = 0;
+//     }
+//   }
+
+//   return maxNum;
+// }
+
+// console.log(findMax(arr));
