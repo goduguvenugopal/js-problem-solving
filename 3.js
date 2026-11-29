@@ -341,10 +341,10 @@
 //   let maxNum = 0;
 
 //   for (let i = 0; i < arr.length; i++) {
-//     if (arr[i] !== 0) {
+//     if (arr[i] === 1) {
 //       counter++;
-//       if (counter > maxNum) maxNum = counter;
 //     } else {
+//       if (counter > maxNum) maxNum = counter;
 //       counter = 0;
 //     }
 //   }
