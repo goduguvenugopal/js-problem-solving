@@ -353,3 +353,25 @@
 // }
 
 // console.log(findMax(arr));
+
+// find number frequency of numbers in given array of numbers 
+
+// const arr = [1, 1, 2, 3, 4, 6, 6, 6, 6, 7, 7, 2, 7, 4, 5, 8, 8];
+
+// const num = 3;
+
+// function findNumFrequency(arr, num) {
+//   const hash = {};
+
+//   for (let i = 0; i < arr.length; i++) {
+//     hash[arr[i]] = (hash[arr[i]] || 0) + 1;
+//   }
+
+//   for (let value in hash) {
+//     if (hash[value] === num) {
+//       return value;
+//     }
+//   }
+// }
+
+// console.log(findNumFrequency(arr, num));
