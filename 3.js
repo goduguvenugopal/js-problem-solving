@@ -354,7 +354,12 @@
 
 // console.log(findMax(arr));
 
-// find number frequency of numbers in given array of numbers 
+// Final Complexity
+// Complexity	Result	Reason
+// Time	O(n)	Two sequential loops
+// Space	O(n)	Hash object stores unique elements
+
+// find number frequency of numbers in given array of numbers
 
 // const arr = [1, 1, 2, 3, 4, 6, 6, 6, 6, 7, 7, 2, 7, 4, 5, 8, 8];
 
@@ -375,3 +380,24 @@
 // }
 
 // console.log(findNumFrequency(arr, num));
+
+// find the single number
+
+ const arr = [1, 3, 2, 1, 3, 2, 5, 8, 4, 5, 4];
+
+function findSingle(arr) {
+  let singleNum = 0;
+
+  for (let i = 0; i < arr.length; i++) {
+    singleNum ^= arr[i];
+    console.log(singleNum);
+    
+  }
+
+  return singleNum;
+}
+
+console.log(findSingle(arr));
+
+
+ 
