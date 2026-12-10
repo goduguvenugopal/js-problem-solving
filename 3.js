@@ -383,21 +383,24 @@
 
 // find the single number
 
- const arr = [1, 3, 2, 1, 3, 2, 5, 8, 4, 5, 4];
+//  const arr = [1,0,2,3,1,2];
 
-function findSingle(arr) {
-  let singleNum = 0;
+// function findSingle(arr) {
+//   let singleNum = 0;
 
-  for (let i = 0; i < arr.length; i++) {
-    singleNum ^= arr[i];
-    console.log(singleNum);
-    
-  }
+//   for (let i = 0; i < arr.length; i++) {
+//     singleNum ^= arr[i];
 
-  return singleNum;
-}
+//   }
 
-console.log(findSingle(arr));
+//   return singleNum;
+// }
 
+// console.log(findSingle(arr));
 
- 
+// Your JavaScript code does not group or search for duplicate numbers. 
+// The mathematical properties of XOR make the final result equivalent to grouping identical numbers together.
+
+// console.log(1 ^ 0 ^ 2 ^ 3 ^ 1 ^ 2); output : 3
+
+// DSA takeaway: You achieve O(n) time because you traverse the array once, and O(1) auxiliary space because you maintain only one variable regardless of the array size.
